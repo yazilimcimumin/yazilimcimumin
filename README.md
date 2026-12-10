@@ -1,109 +1,46 @@
-# 👋 Selamlar! Ben Yazılımcı Mümin.
+# Yazılımcı Mümin | Developer
 
-### "Kodumuz temiz, niyetimiz salih olsun."
+I build practical software projects across education, web applications, creative tools, and games.
 
----
+Eğitim, web uygulamaları, yaratıcı araçlar ve oyunlar alanlarında yazılım projeleri geliştiriyorum.
 
-## 👨‍💻 Hakkımda
+## Published projects / Yayındaki projeler
 
-16 yaşında, Türkiye'nin Batman şehrinde yaşayan bir YKS öğrencisiyim. YKS maratonunun ortasında, algoritmaların, bug'ların ve karmaşık sistemlerin içinde, manevi değerleri ve ilmi hassasiyeti kaybetmeden yazılım geliştiriyor, açık kaynak projelere katkı sağlıyorum.
+The links below are the deployment URLs configured for these public repositories. Availability may vary.
 
----
+Aşağıdaki adresler public depolarda yayın adresi olarak tanımlanmıştır. Erişilebilirlik zaman içinde değişebilir.
 
-## 🔭 Ne Yapıyorum?
+| Project / Proje | Description / Açıklama | Deployment / Yayın |
+|---|---|---|
+| [rx](https://github.com/yazilimcimumin/rx) | Geliştirici portfolyosu / Developer portfolio | [Open / Aç](https://rx-tau.vercel.app) |
+| [sentez](https://github.com/yazilimcimumin/sentez) | Grafik ve uçta yapay zekâ tabanlı sosyal akış analiz prototipi / Graph- and edge-AI social feed analysis prototype | [Open / Aç](https://sentez-eight.vercel.app) |
+| [kor-analiz](https://github.com/yazilimcimumin/kor-analiz) | Orman yangını risk analizini görselleştiren prototip / Prototype visualizing wildfire risk analysis | [Open / Aç](https://kor-analiz.vercel.app) |
+| [futbol-organize](https://github.com/yazilimcimumin/futbol-organize) | Halı saha takımı ve taktik kadro düzenleyici / Five-a-side team and lineup planner | [Open / Aç](https://futbol-organize.vercel.app) |
+| [chores-master](https://github.com/yazilimcimumin/chores-master) | Türkçe-İngilizce kelime öğrenme oyunu / Turkish-English vocabulary game | [Open / Aç](https://chores-master-inky.vercel.app) |
+| [oryantiring](https://github.com/yazilimcimumin/oryantiring) | QR kodlu okul oryantiring ve değer etkinlikleri / QR-based school orienteering and values activities | [Open / Aç](https://oryantiring-theta.vercel.app) |
+| [disleksi](https://github.com/yazilimcimumin/disleksi) | Disleksi/disgrafi risk tarama amaçlı eğitim prototipi; tanı aracı değildir / Educational dyslexia/dysgraphia risk-screening prototype; not a diagnostic tool | [Open / Aç](https://disleksi-sigma.vercel.app) |
+| [iklimvetarim](https://github.com/yazilimcimumin/iklimvetarim) | İklim ve tarım verilerini inceleyen verim tahmin arayüzü / Climate and agricultural data analysis with a yield-prediction interface | [Open / Aç](https://iklimvetarim.vercel.app) |
+| [rdr3](https://github.com/yazilimcimumin/rdr3) | Vahşi Batı temalı 3B macera oyunu prototipi / Western-themed 3D adventure game prototype | [Open / Aç](https://rdr3.vercel.app) |
+| [mech-tactics](https://github.com/yazilimcimumin/mech-tactics) | Sıra tabanlı taktik strateji oyunu / Turn-based tactical strategy game | [Open / Aç](https://mech-tactics.vercel.app) |
+| [haritaoyunu-yc](https://github.com/yazilimcimumin/haritaoyunu-yc) | İki oyunculu konum tahmin oyunu / Two-player location-guessing game | [Open / Aç](https://haritaoyunu-yc.vercel.app) |
+| [kimmilyonerolmakister](https://github.com/yazilimcimumin/kimmilyonerolmakister) | Çoktan seçmeli bilgi yarışması / Multiple-choice trivia game | [Open / Aç](https://kimmilyonerolmakister.vercel.app) |
+| [drive-mad](https://github.com/yazilimcimumin/drive-mad) | Fizik tabanlı tarayıcı sürüş oyunu / Physics-based browser driving game | [Open / Aç](https://drive-mad-weld.vercel.app) |
+| [ikiz-gelisim](https://github.com/yazilimcimumin/ikiz-gelisim) | İkizler için öz değerlendirme ve etkinlik prototipi / Self-reflection and activity prototype for twins | [Open / Aç](https://ikiz-gelisim.vercel.app) |
+| [mathmelodyweb](https://github.com/yazilimcimumin/mathmelodyweb) | Müzik ve ritimle matematik etkinlikleri / Math activities with music and rhythm | [Open / Aç](https://mathmelody.vercel.app) |
+| [car-simulator](https://github.com/yazilimcimumin/car-simulator) | Tarayıcı tabanlı 3B sürüş simülatörü prototipi / Browser-based 3D driving simulator prototype | [Open / Aç](https://car-simulator-khaki.vercel.app) |
+| [cesai-web](https://github.com/yazilimcimumin/cesai-web) | Firebase destekli yapay zekâ sohbet arayüzü / AI chat interface with Firebase integration | [Open / Aç](https://cesai.vercel.app) |
+| [arapus](https://github.com/yazilimcimumin/arapus) | Sesli etkileşimli 3B yapay zekâ asistanı demosu / 3D voice-interactive AI assistant demo | [Open / Aç](https://arapus.vercel.app) |
+| [calisma-p](https://github.com/yazilimcimumin/calisma-p) | Öğretmenler ve öğrenciler için sınav hazırlama/çözme uygulaması / Exam preparation and practice app for teachers and students | [Open / Aç](https://calisma-p.vercel.app) |
+| [iki-kisilik-oyun](https://github.com/yazilimcimumin/iki-kisilik-oyun) | Aynı cihazda 2–4 kişilik mini oyunlar / Mini-games for 2–4 players on one device | [Open / Aç](https://2-4-kisilik.vercel.app) |
+| [peroke](https://github.com/yazilimcimumin/peroke) | Periyodik tabloyu öğreten kart oyunu / Card game for learning the periodic table | [Open / Aç](https://peroke.vercel.app) |
+| [tarih-simulator](https://github.com/yazilimcimumin/tarih-simulator) | Tarih simülasyonu oyunu için tanıtım ve indirme sayfası / Landing and download page for a history simulation game | [Open / Aç](https://tarih-simulator.vercel.app) |
+| [sasaye](https://github.com/yazilimcimumin/sasaye) | Gönderi, profil ve mesajlaşma özellikli sosyal platform prototipi / Social platform prototype with posts, profiles, and messaging | [Open / Aç](https://sasaye.vercel.app) |
+| [hikikomori-terapi](https://github.com/yazilimcimumin/hikikomori-terapi) | Sosyal izolasyon ve günlük rutinler üzerine öz-yönelimli destek prototipi / Self-guided support prototype about social isolation and daily routines | [Open / Aç](https://hikikomori-terapi.vercel.app) |
+| [Discord-Bot-Website](https://github.com/yazilimcimumin/Discord-Bot-Website) | MusicMaker Discord botu için web teması / Website theme for the MusicMaker Discord bot | [Open / Aç](https://musicmaker.vercel.app/) |
+| [wexam_sohbet](https://github.com/yazilimcimumin/wexam_sohbet) | Gerçek zamanlı sohbet web uygulaması / Real-time chat web app | [Open / Aç](https://wexamsb.vercel.app) |
 
-Ben, sadece `Hello World` yazanlardan değilim. İşe yarar, karmaşık ve bazen de vizyoner projeler geliştirmeyi seviyorum. Linux (Mint) enthusiast'ıyım ve C++, Python, Next.js gibi dillerle eğitim ve bilim alanında faydalı yazılımlar oluşturuyorum.
+## Other projects / Diğer projeler
 
----
+Many other repositories contain desktop, mobile, education, and research prototypes. See the [public repositories / public depolar](https://github.com/yazilimcimumin?tab=repositories) for their source code and documentation.
 
-## 🚀 Öne Çıkan Projelerim
-
-GitHub depolarımdan en potansiyelli ve etki potansiyeli yüksek projelerim:
-
-### 📚 Eğitim Teknolojisi
-
-#### 🖥️ [Pardus EBA Okuyucu](https://github.com/yazilimcimumin/pardus-eba-okuyucu)
-**Python** | Açık Kaynak | Yerli OS
-MEB EBA platformundaki dijital içerikleri (PDF, ePub3, HTML5) Pardus işletim sisteminde çevrimdışı olarak güvenli bir şekilde kullanmayı sağlayan yerli kütüphane yönetim sistemi. Türk eğitim sisteminin dijitalleşmesine katkı.
-
-#### 🎓 [Pardus Yol Arkadaşı](https://github.com/yazilimcimumin/pardus-hocalar-rehberi)
-**Python** | Açık Kaynak | On-boarding Sistemi
-Windows'tan Pardus'a geçiş yapan öğretmenler için interaktif rehber. Pardus akıllı tahtalar için optimize edilmiş, sınıf ortamında kolay adaptasyon sağlar.
-
-#### ✒️ [Pardus Akıllı Kalem](https://github.com/yazilimcimumin/pardus-kalem)
-**Python** | Açık Kaynak | Akıllı Tahta Modülü
-Pardus akıllı tahtalar için geliştirilmiş Pinch-to-Zoom motoru ve akıllı kalem sistemi. Tüm akıllı tahtalarla uyumlu, sınıf içi eğitim deneyimini zenginleştirir.
-
-#### 🎬 [Pardus Media Bridge](https://github.com/yazilimcimumin/pardus-media-bridge)
-**Python** | Açık Kaynak | Multimedya Yönetimi
-Pardus akıllı tahta sistemleri için slayt içi multimedya içeriklerinin sorunsuz oynatılmasını ve ekran yansıtma özelliklerini sağlayan kapsamlı çözüm.
-
-#### 🧠 [DysDiag Web - Disleksi Tarama](https://github.com/yazilimcimumin/disleksi)
-**TypeScript/Next.js** | Açık Kaynak | Sağlık-Eğitim
-5-8 yaş arası çocuklarda disleksi ve disgrafi risk taraması yapan ML destekli platform. TensorFlow.js ile client-side analiz, PDF raporlama, %91 doğruluk oranı.
-
-#### 🌾 [AgriClimate AI - Tarım ML](https://github.com/yazilimcimumin/iklimvetarim)
-**HTML5/Vanilla JS** | Açık Kaynak | Makine Öğrenmesi
-Batman ili için 20 yıllık meteoroloji verilerini kullanan tarım verim tahmin sistemi. Random Forest modeli (%91.3 doğruluk), 5 sayfalı dashboard, TÜBİTAK 4006 Bilim Fuarı projesi.
-
-#### 📊 [MathMelody Web](https://github.com/yazilimcimumin/mathmelodyweb)
-**HTML5/Vanilla JS** | Açık Kaynak | Müzik-Matematik
-Akıllı tahta için optimize edilmiş matematiksel zorlukları müzik ritmiyle öğreten platform. 4 müzik türü, ritim uyum testi, detaylı analitik, localStorage desteği.
-
-### 🎮 Oyun & Eğlence
-
-#### 🎮 [Robo Orman - Eğitici Oyun](https://github.com/yazilimcimumin/robo-orman)
-**Python** | Açık Kaynak | 2D Macera
-Türkiye'nin ormanlarını ve yangın önleme bilincini öğreten eğitici oyun. 5 seviye, NPC sohbetleri, çevre bilinci, rutbe sistemi, Windows EXE derlemesi desteği.
-
-#### ⚽ [Futbol Organize](https://github.com/yazilimcimumin/futbol-organize)
-**JavaScript/React** | Açık Kaynak | Spor Yönetimi
-Futbol takımlarını kuşbakışı halısaha üzerinden görsel olarak organize edebileceğin, taktik planlama ve kadro yönetim yapabileceğin modern web uygulaması. [Demo](https://futbol-organize.vercel.app)
-
-#### 👑 [Kim Milyoner Olmak İster](https://github.com/yazilimcimumin/kimmilyonerolmakister)
-**React/Vite** | Açık Kaynak | Quiz Oyunu
-**498 soru**, 15 seviye, 3 joker sistemi, ses efektleri ve müzik. Akıllı tahta optimize (1920x1080), liderlik tablosu, baraj sistemi, profesyonel tasarım. [Demo](https://kimmilyonerolmakister.vercel.app)
-
-#### 🌍 [GeoDuel - Konum Tahmin Düellosu](https://github.com/yazilimcimumin/haritaoyunu-yc)
-**React/Vite** | Açık Kaynak | Coğrafya Oyunu
-Mapillary OAuth ile 60+ ülkeden gerçek sokak görüntüleriyle 2 oyunculu konum tahmin yarışması. Leaflet.js, OpenStreetMap, mesafe bazlı puanlama, dokunmatik ekran uyumlu. [Demo](https://haritaoyunu-yc.vercel.app)
-
-#### 🎯 [Dijital Değerler Rotası - Oryantiring](https://github.com/yazilimcimumin/oryantiring)
-**TypeScript/Next.js 14** | Açık Kaynak | Değer Eğitimi
-Okul bahçesinde QR kodlarla değer görevlerini tamamlayan interaktif oryantiring deneyimi. 5 temel değer, 7 dijital rozet, puan sistemi, demo modu (fuar sunumları için ideal). [Demo](https://oryantiring-theta.vercel.app)
-
-### 👆 İleri Teknoloji
-
-#### 👆 [Kinetik El Takibi](https://github.com/yazilimcimumin/kinetik-el-takibi)
-**Python** | Açık Kaynak | Computer Vision
-Gerçek zamanlı, düşük gecikmeli, modüler mimarili el takip ve kinetik çizim sistemi. MediaPipe/OpenCV kullanarak etkileşimli uygulamalar geliştirmek için temel altyapı sağlar.
-
-### 🚗 Simülasyon & Fizik
-
-#### 🚗 [Car Simulator](https://github.com/yazilimcimumin/car-simulator)
-**JavaScript** | Açık Kaynak | Fizik Simülasyonu
-Araba fiziğini ve sürüş mekaniklerini gerçekçi şekilde simüle eden web tabanlı oyun. Fizik motoru, çarpışma tespiti, dinamik ortamlar.
-
----
-
-## 🛠️ Teknik Becerilerim
-
-* **Diller:** C++, Python, JavaScript (React/Next.js), TypeScript, Bash Scripting.
-* **Sistemler:** Linux (Mint, Debian), Windows, Pardus.
-* **Alanlar:** Computer Vision (MediaPipe/OpenCV), ML (TensorFlow.js, Scikit-learn), Game Development, Backend Development, Eğitim Teknolojisi, Yerli Yazılım Ekosistemi.
-
----
-
-## 🤝 Katkı Sağlamak
-
-Katkılarınızla, bu dijital sadaka-i cariye havuzuna su katabilirsiniz. Kodumu paylaşarak topluma ve eğitim sistemine fayda sağlamaya çalışıyorum.
-
----
-
-## 📫 İletişim
-
-* **Instagram:** [@yazilimcimumin](https://instagram.com/yazilimcimumin)
-
----
-
-> "Geçmişin köklerinden, geleceğin kodlarına..."
+Diğer depolarda masaüstü, mobil, eğitim ve araştırma prototipleri bulunur. Kaynak kodu ve açıklamalar için [public depoları](https://github.com/yazilimcimumin?tab=repositories) inceleyebilirsiniz.
