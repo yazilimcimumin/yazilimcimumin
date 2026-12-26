@@ -39,6 +39,23 @@ Aşağıdaki adresler public depolarda yayın adresi olarak tanımlanmıştır. 
 | [Discord-Bot-Website](https://github.com/yazilimcimumin/Discord-Bot-Website) | MusicMaker Discord botu için web teması / Website theme for the MusicMaker Discord bot | [Open / Aç](https://musicmaker.vercel.app/) |
 | [wexam_sohbet](https://github.com/yazilimcimumin/wexam_sohbet) | Gerçek zamanlı sohbet web uygulaması / Real-time chat web app | [Open / Aç](https://wexamsb.vercel.app) |
 
+## Recent projects / Son projeler
+
+These projects were created in the last three months and include a playable demo or a documented build path.
+
+Bu projeler son üç ay içinde oluşturuldu; oynanabilir demo veya belgelenmiş derleme adımları içeriyor.
+Demo addresses are configured deployment URLs; availability may vary.
+
+Demo adresleri depolarda tanımlı yayın adresleridir; erişilebilirlik zaman içinde değişebilir.
+
+| Project / Proje | Description / Açıklama | Demo / Build |
+|---|---|---|
+| [golf-oyunu](https://github.com/yazilimcimumin/golf-oyunu) | 50 aşamalı 3B mini golf oyunu / 50-stage 3D mini-golf game | [Open / Aç](https://golf-oyunu.vercel.app) |
+| [pizza-simulator](https://github.com/yazilimcimumin/pizza-simulator) | Altı farklı rolde yerel ağda birlikte oynanan 3B pizza restoranı oyunu / 3D co-op pizza restaurant game for LAN, with six roles | [Open / Aç](https://pizza-simulator-umber.vercel.app) |
+| [gemi-surme](https://github.com/yazilimcimumin/gemi-surme) | Prosedürel deniz, liman rotaları ve radar içeren 3B gemi simülasyonu / 3D ship simulator with procedural seas, port routes, and radar | [Open / Aç](https://gemi-surme.vercel.app) |
+| [EduQuestionAPP](https://github.com/yazilimcimumin/EduQuestionAPP) | Çevrimdışı YKS yanlış soru takibi, aralıklı tekrar ve deneme analizi / Offline YKS mistake tracking, spaced repetition, and mock-exam analysis | [APK build](https://github.com/yazilimcimumin/EduQuestionAPP/actions/workflows/build_apk.yml) |
+| [focus-orbit](https://github.com/yazilimcimumin/focus-orbit) | Çevrimdışı Pomodoro ve odaklanma yardımcısı / Offline Pomodoro and deep-work companion | [APK build](https://github.com/yazilimcimumin/focus-orbit/actions/workflows/android-apk.yml) |
+
 ## Other projects / Diğer projeler
 
 Many other repositories contain desktop, mobile, education, and research prototypes. See the [public repositories / public depolar](https://github.com/yazilimcimumin?tab=repositories) for their source code and documentation.
